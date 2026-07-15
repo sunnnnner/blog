@@ -1,0 +1,88 @@
+baseURL = 'https://sunnnnner.github.io/'
+languageCode = 'en-us'
+theme = 'smigle'
+title = '学无止境'
+buildDrafts = false
+paginate = 5
+enableRobotsTXT = true
+enableGitInfo = true
+enableEmoji = true
+enableInlineShortcodes = true
+googleAnalytics = "G-PPPPPPPPP"
+
+# Parameters
+[params]
+subtitle = "少年辛苦终身事,莫向光阴惰寸功。——唐·杜荀鹤《题弟侄书堂》"
+dateFmt = "02.01.2006"
+description = "学无止境,hugo,python,go,java,linux,mysql,redis,nginx,git,github,linux,mysql,redis,nginx,git,github,微服务,个人博客"
+keywords = "hugo,python,go,java,linux,mysql,redis,nginx,git,github,linux,mysql,redis,nginx,git,github,微服务,个人博客"
+
+# Header
+[menu]
+[[menu.main]]
+identifier = "posts"
+name = "主页"
+url = "/posts/"
+weight = 1
+
+[[menu.main]]
+identifier = "categories"
+name = "类别"
+url = "/categories/"
+weight = 2
+
+[[menu.main]]
+identifier = "tags"
+name = "标签"
+url = "/tags/"
+weight = 3
+
+# [[menu.main]]
+# identifier = "GPT-1"
+# name = "GPT-1"
+# url = "https://freegpt.rustcc.com.cn"
+# weight = 4
+
+# [[menu.main]]
+# identifier = "GPT-2"
+# name = "GPT-2"
+# url = "https://vip.rustcc.com.cn"
+# weight = 5
+
+# [[menu.main]]
+# identifier = "GPT-3"
+# name = "GPT-3"
+# url = "https://ai.rustcc.com.cn"
+# weight = 6
+
+# [[menu.main]]
+# identifier = "网站状态"
+# name = "网站状态"
+# url = "https://status.rustcc.com.cn/status/api"
+# weight = 7
+
+
+# Footer
+[[menu.footer]]
+name = "Github"
+url = "https://github.com/Sunnnnner"
+weight = 1
+
+[[menu.footer]]
+name = "StackOverflow"
+url = "https://stackoverflow.com"
+weight = 2
+
+[[menu.footer]]
+name = "Imprint"
+url = "/imprint"
+weight = 3
+
+[build]
+noJSConfigInAssets = false
+useResourceCacheWhen = 'fallback'
+[build.buildStats]
+disableClasses = false
+disableIDs = false
+disableTags = false
+enable = false
